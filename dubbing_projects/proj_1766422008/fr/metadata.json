@@ -1,0 +1,39 @@
+{
+  "project_id": "proj_1766422008",
+  "target_language": "fr",
+  "segments": [
+    {
+      "segment_id": 0,
+      "original_text": "Halo teman-teman programmer, gelombang tinggi sedang jadi isu besar di Indonesia, terutama di wilayah perairan seperti Laut Sumbawa.",
+      "translated_text": "Bonjour les amis programmeurs, les grandes vagues sont un sujet majeur en Indonésie, surtout dans des zones maritimes comme la mer de Sumbawa.",
+      "audio_file": "dubbing_projects\\proj_1766422008\\fr\\segment_000.mp3",
+      "start": 0.0,
+      "end": 7.0
+    },
+    {
+      "segment_id": 1,
+      "original_text": "Dalam video tutorial ini, kita akan belajar bagaimana menggunakan Python dan Machine Learning untuk menganalisis data cuaca dari BMKG dan memprediksi potensi gelombang tinggi.",
+      "translated_text": "Dans ce tutoriel vidéo, nous allons apprendre comment utiliser Python et l'apprentissage automatique pour analyser les données météorologiques de la BMKG et prédire le potentiel de vagues hautes.",
+      "audio_file": "dubbing_projects\\proj_1766422008\\fr\\segment_001.mp3",
+      "start": 7.0,
+      "end": 18.0
+    },
+    {
+      "segment_id": 2,
+      "original_text": "Kita akan membangun sistem prediksi yang bisa membantu nelayan, pelayaran, dan masyarakat pesisir untuk lebih waspada terhadap kondisi laut.",
+      "translated_text": "Nous allons construire un système de prévision qui pourra aider les pêcheurs, la navigation et les communautés côtières à être plus vigilants face aux conditions maritimes.",
+      "audio_file": "dubbing_projects\\proj_1766422008\\fr\\segment_002.mp3",
+      "start": 18.0,
+      "end": 26.0
+    },
+    {
+      "segment_id": 3,
+      "original_text": "Yuk, kita mulai koding bersama-sama.",
+      "translated_text": "Allons-y, commençons à coder ensemble.",
+      "audio_file": "dubbing_projects\\proj_1766422008\\fr\\segment_003.mp3",
+      "start": 26.0,
+      "end": 29.0
+    }
+  ],
+  "processed_at": 1766422044.8379993
+}

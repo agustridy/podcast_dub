@@ -1,0 +1,38 @@
+{
+  "project_id": "proj_1766422008",
+  "original_file": "podcast_episode_001.mp3",
+  "source_language": "id",
+  "target_languages": [
+    "en",
+    "fr",
+    "ja"
+  ],
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Halo teman-teman programmer, gelombang tinggi sedang jadi isu besar di Indonesia, terutama di wilayah perairan seperti Laut Sumbawa.",
+      "speaker": null
+    },
+    {
+      "start": 7.0,
+      "end": 18.0,
+      "text": "Dalam video tutorial ini, kita akan belajar bagaimana menggunakan Python dan Machine Learning untuk menganalisis data cuaca dari BMKG dan memprediksi potensi gelombang tinggi.",
+      "speaker": null
+    },
+    {
+      "start": 18.0,
+      "end": 26.0,
+      "text": "Kita akan membangun sistem prediksi yang bisa membantu nelayan, pelayaran, dan masyarakat pesisir untuk lebih waspada terhadap kondisi laut.",
+      "speaker": null
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "Yuk, kita mulai koding bersama-sama.",
+      "speaker": null
+    }
+  ],
+  "created_at": 1766422013.455793,
+  "status": "transcribed"
+}
